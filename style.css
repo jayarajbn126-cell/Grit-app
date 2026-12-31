@@ -1,0 +1,87 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    background: #18263b;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #d6a64a;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 5px;
+    color: #f5c66a;
+}
+
+header p {
+    margin-top: 8px;
+    color: #b9c5d6;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+section {
+    background: #1b2a40;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: 1px solid #30435c;
+}
+
+h2 {
+    color: #f5c66a;
+    margin-bottom: 15px;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.welcome p {
+    color: #b9c5d6;
+}
+
+.motivation {
+    text-align: center;
+    background: #263b56;
+}
+
+.motivation p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.performance {
+    text-align: center;
+}
+
+.performance h1 {
+    font-size: 45px;
+    color: #f5c66a;
+}
+
+.tasks {
+    min-height: 150px;
+}
+
+#task-list {
+    color: #dce5f2;
+}

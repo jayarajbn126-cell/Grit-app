@@ -1,0 +1,9 @@
+
+{
+  "name": "GRIT - Daily Progress",
+  "short_name": "GRIT",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#18263b"
+}
